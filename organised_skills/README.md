@@ -1,6 +1,6 @@
 # Organised skills
 
-48 Claude Code skills, grouped by purpose. Each Source link opens the skill's own folder on GitHub (for `humanizer`, the whole repo).
+49 Claude Code skills, grouped by purpose. Each Source link opens the skill's own folder on GitHub (for `humanizer`, the whole repo).
 
 Skills marked \* only run when you type their name, such as `/handoff`. Claude can also start the others by itself when they fit the task.
 
@@ -61,6 +61,7 @@ Taking work from idea to finished code.
 | [`implement-spec`](./project-workflow/implement-spec/SKILL.md) \* | Builds a whole spec on one branch, using parallel subagents for its tickets. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/implement-spec) |
 | [`retro`](./project-workflow/retro/SKILL.md) \* | Looks back over a coding session for improvements to the agent's setup. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/retro) |
 | [`ea`](./project-workflow/ea/SKILL.md) \* | An executive assistant that delegates work and remembers what it learns. Needs `retro`, `to-spec`, `to-tickets` and `implement-spec` beside it in this folder. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/in-progress/ea) |
+| [`requirement-writer`](./project-workflow/requirement-writer/SKILL.md) | Interviews you about a product idea, then writes a Problem Framing, SRD or PRD document. Translated into English from the original. | [divikwu/product-requirement-craft](https://github.com/divikwu/product-requirement-craft/tree/main/skills/requirement-writer) |
 
 ## ideas-and-research
 
@@ -126,3 +127,4 @@ Learning and course material.
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 1 |
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 1 |
 | [blader/humanizer](https://github.com/blader/humanizer) | 1 |
+| [divikwu/product-requirement-craft](https://github.com/divikwu/product-requirement-craft) | 1 |
