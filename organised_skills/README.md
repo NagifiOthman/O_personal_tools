@@ -1,6 +1,6 @@
 # Organised skills
 
-49 Claude Code skills, grouped by purpose. Each Source link opens the skill's own folder on GitHub (for `humanizer`, the whole repo).
+50 Claude Code skills, grouped by purpose. Each Source link opens the skill's own folder on GitHub (for `humanizer` and `icm-architect`, the whole repo).
 
 Skills marked \* only run when you type their name, such as `/handoff`. Claude can also start the others by itself when they fit the task.
 
@@ -44,6 +44,7 @@ Structuring a codebase and its vocabulary.
 | [`domain-modeling`](./architecture/domain-modeling/SKILL.md) | Defines a project's terms in a glossary and records key decisions as ADRs. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/domain-modeling) |
 | [`setup-ts-deep-modules`](./architecture/setup-ts-deep-modules/SKILL.md) \* | Sets up dependency-cruiser so TypeScript packages can only be used through their entry points. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/in-progress/setup-ts-deep-modules) |
 | [`software-factory`](./architecture/software-factory/SKILL.md) \* | Shared vocabulary for designing a system of agents that turns tickets into merged code. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/in-progress/software-factory) |
+| [`icm-architect`](./architecture/icm-architect/SKILL.md) | Designs a process or idea as a folder workspace for AI agents, or reorganises an existing folder, repo or vault into one. | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) |
 
 ## project-workflow
 
@@ -128,3 +129,4 @@ Learning and course material.
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 1 |
 | [blader/humanizer](https://github.com/blader/humanizer) | 1 |
 | [divikwu/product-requirement-craft](https://github.com/divikwu/product-requirement-craft) | 1 |
+| [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 1 |
