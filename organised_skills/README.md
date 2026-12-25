@@ -1,10 +1,20 @@
 # Organised skills
 
-50 Claude Code skills, grouped by purpose. Each Source link opens the skill's own folder on GitHub (for `humanizer` and `icm-architect`, the whole repo).
+51 Claude Code skills, grouped by purpose. Each Source link opens the skill's own folder on GitHub (for `humanizer` and `icm-architect`, the whole repo).
 
 Skills marked \* only run when you type their name, such as `/handoff`. Claude can also start the others by itself when they fit the task.
 
-Claude Code finds these skills through links in `~/.claude/skills`. If you move or rename a folder here, update its link there.
+## Install
+
+After cloning, run this from the repo folder (on Windows, in Git Bash):
+
+```bash
+bash install_skills.sh
+```
+
+It links every skill into `~/.claude/skills`. After that, whenever `git pull` brings in skills that are not installed, git asks whether to install everything. If you pull through Claude Code, Claude asks instead.
+
+Skills you already installed update with the pull itself, because they are links to this folder. If you add, move or rename a skill here, run `/sync-skills` to sort it, update this README and fix the links.
 
 ## code-review
 
@@ -109,6 +119,7 @@ Managing sessions and manual steps.
 | [`claude-handoff`](./session-tools/claude-handoff/SKILL.md) \* | Writes that summary and starts a background Claude agent with it. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/in-progress/claude-handoff) |
 | [`wait-what`](./session-tools/wait-what/SKILL.md) \* | Asks the agent to explain its last message again, more clearly. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/productivity/wait-what) |
 | [`wizard`](./session-tools/wizard/SKILL.md) | Generates an interactive bash script that walks you through steps only a person can do. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/wizard) |
+| [`sync-skills`](./session-tools/sync-skills/SKILL.md) | Sorts new skills into these folders, updates this README and installs the skills in Claude Code. | [NagifiOthman/O_personal_tools](https://github.com/NagifiOthman/O_personal_tools/tree/main/organised_skills/session-tools/sync-skills) |
 
 ## learning
 
@@ -130,3 +141,4 @@ Learning and course material.
 | [blader/humanizer](https://github.com/blader/humanizer) | 1 |
 | [divikwu/product-requirement-craft](https://github.com/divikwu/product-requirement-craft) | 1 |
 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 1 |
+| [NagifiOthman/O_personal_tools](https://github.com/NagifiOthman/O_personal_tools) | 1 |
