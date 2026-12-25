@@ -1,0 +1,3 @@
+# Bash cannot run these with Windows line endings.
+/install_skills.sh text eol=lf
+/organised_skills/**/*.sh text eol=lf
