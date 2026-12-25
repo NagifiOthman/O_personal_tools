@@ -23,7 +23,7 @@ Installed skills are links into the repo, so a pull updates those straight away,
 
 ## Organise
 
-1. Run `git status` and `git fetch`. If there are changes you didn't make, ask before touching them. If the current branch is already merged, start a new branch from `origin/main`.
+1. Run `git status` and `git fetch`. If there are changes you didn't make, ask before touching them. Work on `main`: switch to it if needed, and pull first. The user wants everything on one branch, so don't create a branch or pull request unless they ask.
 2. Run the check script.
 3. Move each skill reported as "not organised yet" to `organised_skills/<category>/<skill>/`, using `git mv` if it is tracked.
    - Choose the category from the one-line descriptions in the repo's root `README.md`, and keep the structure that is there. Ask before adding, renaming or merging categories.
@@ -36,6 +36,6 @@ Installed skills are links into the repo, so a pull updates those straight away,
    - the counts in the Source repos table
 5. Run the check script again until it reports that the folder and README match.
 6. Ask whether to install everything, as above. Moving or renaming a skill breaks its link until this runs, so say that if you moved one.
-7. Show the user what changed. Commit on the branch, and push only if they asked for that.
+7. Show the user what changed. Commit on `main`, and push only if they asked for that.
 
 Removing a skill deletes its folder, so confirm the name with the user first.
