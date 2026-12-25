@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# Compares organised_skills with its README and lists what does not match.
+# Compares organised_skills with the repo README and lists what does not match.
 # Changes nothing. Exits 1 if it finds a problem.
 #   check_skills.sh [repo folder]
 set -euo pipefail
 
 if [ $# -gt 0 ]; then cd "$1"; else cd -P "$(dirname "$0")"; cd "$(git rev-parse --show-toplevel)"; fi
-[ -f organised_skills/README.md ] || { echo "No organised_skills/README.md in $(pwd)" >&2; exit 2; }
+[ -d organised_skills ] && [ -f README.md ] || { echo "No organised_skills folder and README.md in $(pwd)" >&2; exit 2; }
 
 files=(); placed=" "; problems=""
 add() { problems="$problems- $1"$'\n'; }
@@ -52,7 +52,7 @@ problems="$problems$(awk '
   /^[0-9]+ Claude Code skills/ { counted = 1; if ($1 != total) say("README says " $1 " skills, but there are " total) }
   /^## / { section = substr($0, 4); next }
   /^\| \[`/ {
-    path = $0; sub(/^[^(]*\(\.\//, "", path); sub(/\/SKILL\.md\).*/, "", path)
+    path = $0; sub(/^[^(]*\(\.\/organised_skills\//, "", path); sub(/\/SKILL\.md\).*/, "", path)
     split(path, p, "/")
     if (listed[path]++) say("listed twice in README: " path)
     if (!(path in have)) { say("in README but not in the folder: " path); next }
@@ -75,13 +75,13 @@ problems="$problems$(awk '
     for (r in from) if (claimed[r] + 0 != from[r]) say("Source repos table: " r " should be " from[r])
     for (r in claimed) if (!(r in from)) say("Source repos table: no skill uses " r)
   }
-' readme=organised_skills/README.md "${files[@]}" organised_skills/README.md | sort)"
+' readme=README.md "${files[@]}" README.md | sort)"
 
 if [ -n "${problems//[$'\n']/}" ]; then
   echo "To fix:"; printf '%s\n' "$problems" | grep .
   status=1
 else
-  echo "organised_skills and its README match."
+  echo "organised_skills and the README match."
   status=0
 fi
 echo

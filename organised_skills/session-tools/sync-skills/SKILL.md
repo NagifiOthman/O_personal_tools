@@ -1,6 +1,6 @@
 ---
 name: sync-skills
-description: Keep the user's personal tools repo in order. Sorts skills into the organised_skills category folders, updates its README, and links the skills into Claude Code. Use when the user adds, moves, renames or removes a skill in that repo, asks to organise, sync or install their skills, or pulls from their personal tools repo.
+description: Keep the user's personal tools repo in order. Sorts skills into the organised_skills category folders, updates the repo README, and links the skills into Claude Code. Use when the user adds, moves, renames or removes a skill in that repo, asks to organise, sync or install their skills, or pulls from their personal tools repo.
 ---
 
 # Sync skills
@@ -26,11 +26,11 @@ Installed skills are links into the repo, so a pull updates those straight away,
 1. Run `git status` and `git fetch`. If there are changes you didn't make, ask before touching them. If the current branch is already merged, start a new branch from `origin/main`.
 2. Run the check script.
 3. Move each skill reported as "not organised yet" to `organised_skills/<category>/<skill>/`, using `git mv` if it is tracked.
-   - Choose the category from the one-line descriptions in `organised_skills/README.md`, and keep the structure that is there. Ask before adding, renaming or merging categories.
+   - Choose the category from the one-line descriptions in the repo's root `README.md`, and keep the structure that is there. Ask before adding, renaming or merging categories.
    - Name the folder after `name` in the skill's frontmatter. If that name is taken, ask which one to keep.
    - Read a skill from someone else before adding it, scripts included, and tell the user about anything risky. Keep its licence file. This repo is public, so ask before adding one that has no licence.
    - `AI_stacks` holds whole source projects. Copy a skill out of it only when the user asks for that skill, and leave the original there.
-4. Update `organised_skills/README.md`:
+4. Update the repo's root `README.md`:
    - the number of skills in the first line
    - one row under the skill's category: name and link, a short plain-English description, and its source. Put `\*` after the link if the frontmatter has `disable-model-invocation: true`
    - the counts in the Source repos table
